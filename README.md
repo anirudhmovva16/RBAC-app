@@ -226,10 +226,10 @@ Key/value system settings configurable by Super Admin (`site_name`,
 
 ## 7. Bonus Features Included
 
-- ✅ **Dark mode toggle** (persisted in `localStorage`, applied before first paint).
-- ✅ **Pagination** on user lists and the system-logs feed.
-- ✅ **Export to CSV** of the (filtered) visible user list.
-- ✅ **Audit logs** — every login/logout/create/update/delete/setting change is
+-  **Dark mode toggle** (persisted in `localStorage`, applied before first paint).
+-  **Pagination** on user lists and the system-logs feed.
+-  **Export to CSV** of the (filtered) visible user list.
+-  **Audit logs** — every login/logout/create/update/delete/setting change is
   recorded and surfaced in the Super Admin **Logs** page and dashboard feed.
 
 
@@ -242,8 +242,8 @@ With the backend running:
 ```bash
 # login as super admin
 curl -s localhost:8000/api/auth/login \
-  -H 'Content-Type: application/json' \
-  -d '{"email":"superadmin@example.com","password":"Super@123"}'
+  -H "Content-Type: application/json" \
+  -d "{"email":"superadmin@example.com","password":"Super@123"}"
 
 # use the returned access_token
 curl -s localhost:8000/api/dashboard -H "Authorization: Bearer <ACCESS_TOKEN>"
