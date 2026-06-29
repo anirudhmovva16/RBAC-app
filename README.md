@@ -232,7 +232,6 @@ Key/value system settings configurable by Super Admin (`site_name`,
 - ✅ **Audit logs** — every login/logout/create/update/delete/setting change is
   recorded and surfaced in the Super Admin **Logs** page and dashboard feed.
 
-_(Email verification on signup was intentionally not included.)_
 
 ---
 
